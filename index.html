@@ -6,172 +6,187 @@
     <title>Huai An Fang - Resume</title>
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; }
-        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 5px; }
+        h1 { color: #2c3e50; margin-top: 0; margin-bottom: 5px; }
         h2 { color: #34495e; border-bottom: 1px solid #eee; padding-bottom: 5px; margin-top: 30px; }
         h3 { color: #2980b9; margin-bottom: 5px; }
-        .contact-info { margin-bottom: 20px; font-size: 0.95em; color: #666; }
+        
+        /* 新增的頭像與標題排版樣式 */
+        .profile-container { display: flex; align-items: center; gap: 25px; border-bottom: 2px solid #eee; padding-bottom: 20px; margin-bottom: 20px; }
+        .profile-pic { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #ecf0f1; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .header-content { display: flex; flex-direction: column; }
+        
+        .contact-info { margin-bottom: 0; font-size: 0.95em; color: #666; }
         .contact-info a { color: #2980b9; text-decoration: none; }
         .job-meta { font-style: italic; color: #7f8c8d; margin-bottom: 10px; font-size: 0.9em; }
         ul { margin-top: 0; padding-left: 20px; }
         li { margin-bottom: 5px; }
         .skills, .languages, .certifications { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding-left: 0; }
         .skills li, .languages li, .certifications li { background: #ecf0f1; padding: 5px 10px; border-radius: 5px; font-size: 0.9em; }
+        
+        /* 讓手機版顯示也美觀 */
+        @media (max-width: 600px) {
+            .profile-container { flex-direction: column; text-align: center; }
+        }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Huai An Fang [cite: 9]</h1>
-        <div class="contact-info">
-            Developer [cite: 10] | Taipei-Keelung Metropolitan area [cite: 11] <br>
-            Email: <a href="mailto:liddle.fang@gmail.com">liddle.fang@gmail.com</a> [cite: 2] <br>
-            LinkedIn: <a href="https://www.linkedin.com/in/liddlefang" target="_blank">www.linkedin.com/in/liddlefang</a> [cite: 3, 4] <br>
-            Blog: <a href="https://substack.com/@huaianstrat" target="_blank">substack.com/@huaianstrat</a> [cite: 5]
+    <header class="profile-container">
+        <img src="profile.png" alt="Huai An Fang" class="profile-pic">
+        
+        <div class="header-content">
+            <h1>Huai An Fang</h1>
+            <div class="contact-info">
+                Developer | Taipei-Keelung Metropolitan area <br>
+                Email: <a href="mailto:liddle.fang@gmail.com">liddle.fang@gmail.com</a> <br>
+                LinkedIn: <a href="https://www.linkedin.com/in/liddlefang" target="_blank">www.linkedin.com/in/liddlefang</a> <br>
+                Blog: <a href="https://substack.com/@huaianstrat" target="_blank">substack.com/@huaianstrat</a>
+            </div>
         </div>
     </header>
 
     <section>
-        <h2>Top Skills [cite: 6]</h2>
+        <h2>Top Skills</h2>
         <ul class="skills">
-            <li>iOS [cite: 7]</li>
-            <li>.NET Core [cite: 8]</li>
-            <li>Microsoft Azure [cite: 16]</li>
+            <li>iOS</li>
+            <li>.NET Core</li>
+            <li>Microsoft Azure</li>
         </ul>
     </section>
 
     <section>
-        <h2>Experience [cite: 12]</h2>
+        <h2>Experience</h2>
 
         <div class="job">
-            <h3>智鏈 [cite: 13]</h3>
-            <div class="job-meta">資深開發人員 [cite: 14] | August 2023 - Present (2 years 8 months) [cite: 15]</div>
+            <h3>智鏈</h3>
+            <div class="job-meta">資深開發人員 | August 2023 - Present (2 years 8 months)</div>
         </div>
 
         <div class="job">
-            <h3>Edenred Taiwan [cite: 24]</h3>
-            <div class="job-meta">Developer [cite: 25] | September 2020 - August 2023 (3 years) | 台灣 臺北市 [cite: 26]</div>
+            <h3>Edenred Taiwan</h3>
+            <div class="job-meta">Developer | September 2020 - August 2023 (3 years) | 台灣 臺北市</div>
             <ul>
-                <li>1. Xamarin App Development. [cite: 27]</li>
-                <li>2. Backend Service (ASP.NET Core 3, ASP.NET Core 6) [cite: 28]</li>
-                <li>3. Build Jenkins and ELK Stack for development. [cite: 29]</li>
+                <li>1. Xamarin App Development.</li>
+                <li>2. Backend Service (ASP.NET Core 3, ASP.NET Core 6)</li>
+                <li>3. Build Jenkins and ELK Stack for development.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Tripim Inc. [cite: 30]</h3>
-            <div class="job-meta">Senior Consultant [cite: 31] | July 2017 - September 2020 (3 years 3 months) [cite: 32] | Tainan City, Taiwan [cite: 33]</div>
+            <h3>Tripim Inc.</h3>
+            <div class="job-meta">Senior Consultant | July 2017 - September 2020 (3 years 3 months) | Tainan City, Taiwan</div>
             <ul>
-                <li>1. Mobile App Development [cite: 34]</li>
-                <li>2. Xamarin Technique Support [cite: 35]</li>
-                <li>3. iOS Technique Support (Ojective-C, Swift) [cite: 36]</li>
-                <li>4. Android Technique Support (Java, Kotlin) [cite: 37]</li>
-                <li>5. Windows/Web with C# Technique Support (C#, VB.NET) [cite: 38]</li>
+                <li>1. Mobile App Development</li>
+                <li>2. Xamarin Technique Support</li>
+                <li>3. iOS Technique Support (Ojective-C, Swift)</li>
+                <li>4. Android Technique Support (Java, Kotlin)</li>
+                <li>5. Windows/Web with C# Technique Support (C#, VB.NET)</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>ThinkPower Information [cite: 39]</h3>
-            <div class="job-meta">Senior Consultant [cite: 40] | September 2015 - July 2017 (1 year 11 months) [cite: 41] | Taipei City, Taiwan [cite: 42]</div>
+            <h3>ThinkPower Information</h3>
+            <div class="job-meta">Senior Consultant | September 2015 - July 2017 (1 year 11 months) | Taipei City, Taiwan</div>
             <ul>
-                <li>Build mobile development team. [cite: 43]</li>
-                <li>Xamarin development consulting. [cite: 44]</li>
+                <li>Build mobile development team.</li>
+                <li>Xamarin development consulting.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>ST&T Electric Corp. [cite: 45]</h3>
-            <div class="job-meta">Software Engineer [cite: 46] | May 2015 - September 2015 (5 months) [cite: 47]</div>
+            <h3>ST&T Electric Corp.</h3>
+            <div class="job-meta">Software Engineer | May 2015 - September 2015 (5 months)</div>
             <ul>
-                <li>Develop iOS/Windows applications to connect IOT devices. [cite: 48]</li>
-                <li>Plan clouding service for IOT devices. [cite: 49]</li>
-                <li>Try to find scenario for improve home life. [cite: 51]</li>
+                <li>Develop iOS/Windows applications to connect IOT devices.</li>
+                <li>Plan clouding service for IOT devices.</li>
+                <li>Try to find scenario for improve home life.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Galf INC. [cite: 52]</h3>
-            <div class="job-meta">Co-Founder [cite: 53] | September 2014 - February 2015 (6 months) [cite: 54] | Taipei City, Taiwan [cite: 55]</div>
+            <h3>Galf INC.</h3>
+            <div class="job-meta">Co-Founder | September 2014 - February 2015 (6 months) | Taipei City, Taiwan</div>
             <ul>
-                <li>Develop the platform for developers/UX designers to tracing user's interaction with their app. [cite: 56]</li>
+                <li>Develop the platform for developers/UX designers to tracing user's interaction with their app.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Heeyuki Co., Ltd. [cite: 57]</h3>
-            <div class="job-meta">Mobile Developer [cite: 58] | June 2012 - September 2014 (2 years 4 months) [cite: 59]</div>
+            <h3>Heeyuki Co., Ltd.</h3>
+            <div class="job-meta">Mobile Developer | June 2012 - September 2014 (2 years 4 months)</div>
             <ul>
-                <li>Lead team to develop solutions about third payment system and e-comerce systems. [cite: 60, 61]</li>
-                <li>Using iOS/Android cooperation with Azure platform. [cite: 62]</li>
+                <li>Lead team to develop solutions about third payment system and e-comerce systems.</li>
+                <li>Using iOS/Android cooperation with Azure platform.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>ACTi Corporation [cite: 63]</h3>
-            <div class="job-meta">Project Manager [cite: 64] | August 2009 - May 2012 (2 years 10 months) [cite: 65]</div>
-            <p>Lead team, plan company's infrastructure and perform changes. [cite: 66]</p>
+            <h3>ACTi Corporation</h3>
+            <div class="job-meta">Project Manager | August 2009 - May 2012 (2 years 10 months)</div>
+            <p>Lead team, plan company's infrastructure and perform changes.</p>
             <ul>
-                <li>1. Infrastructure Establish and Management [cite: 67]</li>
-                <li>2. Application Lifecycle Management [cite: 68]</li>
-                <li>3. Mobile Development [cite: 69]</li>
-                <li>4. WinForm Development [cite: 70]</li>
+                <li>1. Infrastructure Establish and Management</li>
+                <li>2. Application Lifecycle Management</li>
+                <li>3. Mobile Development</li>
+                <li>4. WinForm Development</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Polaris Securities [cite: 71]</h3>
-            <div class="job-meta">Senior Software Engineer [cite: 72] | April 2008 - August 2009 (1 year 5 months) [cite: 73]</div>
-            <p>Play a main role in these project. [cite: 74]</p>
+            <h3>Polaris Securities</h3>
+            <div class="job-meta">Senior Software Engineer | April 2008 - August 2009 (1 year 5 months)</div>
+            <p>Play a main role in these project.</p>
             <ul>
-                <li>1. iOS Stock Trading App for H.K.: i-Winner [cite: 75]</li>
-                <li>2. Other ASP and ASP.NET sites [cite: 76]</li>
+                <li>1. iOS Stock Trading App for H.K.: i-Winner</li>
+                <li>2. Other ASP and ASP.NET sites</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Bank of Oversea Chinese [cite: 77]</h3>
-            <div class="job-meta">Senior Software Engineer [cite: 78] | March 2007 - February 2008 (1 year) [cite: 79]</div>
-            <p>Bank of Oversea Chinese acquired by CITI Bank(Taiwan) in Dec. 2007. [cite: 80]</p>
+            <h3>Bank of Oversea Chinese</h3>
+            <div class="job-meta">Senior Software Engineer | March 2007 - February 2008 (1 year)</div>
+            <p>Bank of Oversea Chinese acquired by CITI Bank(Taiwan) in Dec. 2007.</p>
             <ul>
-                <li>1. General Ledger Reporting System: Integrate SSIS, WinForm, ASP.NET and SQL Server. [cite: 82, 83]</li>
-                <li>2. Other ASP.NET websites. [cite: 84]</li>
+                <li>1. General Ledger Reporting System: Integrate SSIS, WinForm, ASP.NET and SQL Server.</li>
+                <li>2. Other ASP.NET websites.</li>
             </ul>
         </div>
 
         <div class="job">
-            <h3>Wave Tronex Inc. [cite: 85]</h3>
-            <div class="job-meta">Application Developer [cite: 86] | June 2003 - February 2007 (3 years 9 months) [cite: 87]</div>
-            <p>Develop and maintain these systems. [cite: 88]</p>
+            <h3>Wave Tronex Inc.</h3>
+            <div class="job-meta">Application Developer | June 2003 - February 2007 (3 years 9 months)</div>
+            <p>Develop and maintain these systems.</p>
             <ul>
-                <li>1. Application Testing and Performance (.NET platform). [cite: 89]</li>
-                <li>2. Licensing System. [cite: 90]</li>
-                <li>3. IC Testing Application (Signal Recognition) [cite: 91]</li>
-                <li>4. Parallel Computing Research [cite: 92]</li>
+                <li>1. Application Testing and Performance (.NET platform).</li>
+                <li>2. Licensing System.</li>
+                <li>3. IC Testing Application (Signal Recognition)</li>
+                <li>4. Parallel Computing Research</li>
             </ul>
         </div>
     </section>
 
     <section>
-        <h2>Languages [cite: 17]</h2>
+        <h2>Languages</h2>
         <ul class="languages">
-            <li>English (Elementary) [cite: 18]</li>
-            <li>Chinese (Native or Bilingual) [cite: 19]</li>
+            <li>English (Elementary)</li>
+            <li>Chinese (Native or Bilingual)</li>
         </ul>
     </section>
 
     <section>
-        <h2>Certifications [cite: 20]</h2>
+        <h2>Certifications</h2>
         <ul class="certifications">
-            <li>MCSD1: Microsoft .NET [cite: 21]</li>
-            <li>MCAD: Microsoft.NET [cite: 22]</li>
-            <li>MCPS: Microsoft Certified Professional [cite: 23]</li>
+            <li>MCSD1: Microsoft .NET</li>
+            <li>MCAD: Microsoft.NET</li>
+            <li>MCPS: Microsoft Certified Professional</li>
         </ul>
     </section>
 
     <section>
-        <h2>Education [cite: 93]</h2>
+        <h2>Education</h2>
         <div>
-            <h3>Chung Yuan Christian University [cite: 94]</h3>
-            <p>Bachelor's Degree (1992-1997) [cite: 95]</p>
+            <h3>Chung Yuan Christian University</h3>
+            <p>Bachelor's Degree (1992-1997)</p>
         </div>
     </section>
 
